@@ -1,0 +1,53 @@
+{
+  "short_name": "SUAMS",
+  "name": "SUAMS - Smart University Attendance",
+  "description": "Smart University Attendance Management System with Dynamic QR Code verification, real-time analytics, and offline scan persistence.",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/apple-touch-icon.png",
+      "type": "image/png",
+      "sizes": "180x180"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "categories": ["education", "productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Scan QR Attendance",
+      "short_name": "Scan QR",
+      "description": "Instant dynamic QR code attendance scanner",
+      "url": "/?tab=scan_qr",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Attendance Reports",
+      "short_name": "Reports",
+      "description": "View course eligibility and analytics",
+      "url": "/?tab=reports",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
